@@ -1,5 +1,5 @@
 ## HASH Functions
-***
+
 ### `SHA256`
 SHA256 Hash Function.  
 
