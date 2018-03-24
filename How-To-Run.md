@@ -6,4 +6,6 @@ File for binary operations is cq_binary.q . It has no dependency on other file s
 ***
 File for cryptographic functions is cryptoq.q . Code in this file uses binary operations and hence has dependency on file cq_binary.q .    
 
-That file is not loaded internally by this file so please make sure that you load Q file for binary operations first and then load this file. After that you can start using functions inside its namespace.
+That file is not loaded internally by this file so please make sure that you load Q file for binary operations first and then load this file. After that you can start using functions inside its namespace.  
+
+Functions List on page: [Cryptographic Funtions](https://github.com/asatirahul/cryptoq/wiki/Cryptographic-Functions)
