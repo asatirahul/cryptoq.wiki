@@ -31,6 +31,17 @@ Key and Msg both are strings.
 **Example**: ` q) .cryptoq.hmac_sha256["key";"sha256"]   `  
 output - 0x03a3d59e25cbbc43ee3efe3517163d248f03f83b26146a79200ebc11e947e0a5
 
+### `SHA512 HMAC`
+SHA512 HMAC Function.   
+   
+**Function** : `.cryptoq.hmac_sha512 `    
+
+**Syntax**:  `.cryptoq.hmac_sha512[Key;Msg] -> hashed hex value   `  
+Key and Msg both are strings.
+
+**Example**: ` q) .cryptoq.hmac_sha512["key";"sha512"]   `  
+output - 0xebfc45ad807a32cc1f17fcbf4003d83e8127242aca3f156e5de3a6a0b5dcbce0aad91d349ec7f13d5f3c32dbb95b9c925c30b9a522412d147e0b0505715d6891
+
 ### `MD5 HMAC`
 MD5 HMAC Function.   
    
