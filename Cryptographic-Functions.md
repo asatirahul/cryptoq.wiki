@@ -19,6 +19,26 @@ SHA512 Hash Function.
 **Example**: ` q) .cryptoq.sha512["sha512"]   `  
 output - 0x1f9720f871674c18e5fecff61d92c1355cd4bfac25699fb7ddfe7717c9669b4d085193982402156122dfaa706885fd64741704649795c65b2a5bdec40347e28a
 
+### `SHA224`
+SHA224 Hash Function.  
+
+**Function** : `.cryptoq.sha224 `  
+
+**Syntax**:  `.cryptoq.sha224[string] -> hashed hex value   `
+
+**Example**: ` q) .cryptoq.sha224["sha224"]   `  
+output - 0x0c09da79784db99e87994ae6a7e0d87fdfcd1913f5d45d0b1c3ed975
+
+### `SHA384`
+SHA384 Hash Function.  
+
+**Function** : `.cryptoq.sha384 `  
+
+**Syntax**:  `.cryptoq.sha384[string] -> hashed hex value   `
+
+**Example**: ` q) .cryptoq.sha384["sha384"]   `  
+output - 0x7ce49e4dcba0ff9b73658f077b077d852e30405d1e2890f9b80e7fac4970bb405f6dfcf1ebc1642019f05a818e59d218
+
 ## HMAC Functions
 ### `SHA256 HMAC`
 SHA256 HMAC Function.   
