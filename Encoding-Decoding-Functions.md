@@ -1,5 +1,6 @@
 ## Encoding Functions
 ### `Base64 Encode`
+**==>For Strings<==**
 
 **Function** : `.cryptoq.b64_encode `  
 
@@ -11,7 +12,7 @@ output - "ZW5jb2RlLW1l"
 ### `Base64 Json Encode`
 Convert input to json first and then encode it.
 
-Used for encoding-decoding of data structures like dictionay, list.
+**Used for encoding-decoding of data structures like dictionay, list.**
 
 **Function** : `.cryptoq.b64_json_encode `  
 
@@ -22,6 +23,7 @@ output - "eyJhIjoxLCJiIjoyfQ=="
 
 ## Decoding Functions
 ### `Base64 Decode`
+**==>For Strings<==**
 
 **Function** : `.cryptoq.b64_decode `  
 
@@ -33,7 +35,8 @@ output - "encode-me"
 ### `Base64 Json Decode`
 Accepts encoded Json structure and returns parsed data from original Json data.
 
-Used for encoding-decoding of data structures like dictionay, list.
+**Used for encoding-decoding of data structures like dictionay, list.**
+
 **Function** : `.cryptoq.b64_json_decode `  
 
 **Syntax**:  `.cryptoq.b64_json_decode[string] -> decoded-parsed data structure    `
